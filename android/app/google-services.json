@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830540721431",
+    "project_id": "alza---the-alzhiemer-s-assist",
+    "storage_bucket": "alza---the-alzhiemer-s-assist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830540721431:android:0278f332ab52fdd51a9b52",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2JjAz8E-QNo-3-Czbe7wirmkiv_XC5Ys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

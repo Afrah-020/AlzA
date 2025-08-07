@@ -1,0 +1,25 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "alza---the-alzhiemer-s-assist",
+                    "appId": "1:830540721431:android:0278f332ab52fdd51a9b52",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "alza---the-alzhiemer-s-assist",
+                    "configurations": {
+                        "android": "1:830540721431:android:0278f332ab52fdd51a9b52",
+                        "ios": "1:830540721431:ios:5e4639cbb4d9cf801a9b52",
+                        "macos": "1:830540721431:ios:5e4639cbb4d9cf801a9b52",
+                        "web": "1:830540721431:web:04451d5f4ad1c1441a9b52",
+                        "windows": "1:830540721431:web:97ec6577594da40a1a9b52"
+                    }
+                }
+            }
+        }
+    }
+}
